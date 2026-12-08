@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, reactive, ref, shallowRef, watch } from 'vue'
 import {
-  Astroid,
   Baseline,
   BookA,
   ChevronDown,
@@ -13,6 +12,7 @@ import {
   Languages,
   MessageCircleQuestionMark,
   Settings,
+  Sparkles,
   SpellCheck2,
 } from '@lucide/vue'
 import type { Reader } from '@foxycape/core/kernal'
@@ -527,7 +527,7 @@ const getCheckColor = (color: string) => {
           <BookA class="fpdf-icon" />
         </button>
         <button v-if="visibility.displayAiInToolbar" type="button" class="foxycape-pdf-mark-toolbar__btn clickable-icon" :aria-label="labels.ai()" @click.stop="openAi()">
-          <Astroid class="fpdf-icon" />
+          <Sparkles class="fpdf-icon" :stroke-width="1.75" />
         </button>
         <div ref="moreRoot" class="foxycape-pdf-mark-toolbar__more-wrap">
           <button type="button" class="foxycape-pdf-mark-toolbar__btn clickable-icon" :aria-label="labels.more()" :aria-expanded="moreOpen" @click.stop="moreOpen = !moreOpen">
@@ -547,7 +547,7 @@ const getCheckColor = (color: string) => {
               <Languages v-else-if="item.id === 'displayTranslateInToolbar'" class="fpdf-icon" />
               <MessageCircleQuestionMark v-else-if="item.id === 'displayExplainPassageInToolbar'" class="fpdf-icon" />
               <BookA v-else-if="item.id === 'displayLookupWordInToolbar'" class="fpdf-icon" />
-              <Astroid v-else class="fpdf-icon" />
+              <Sparkles v-else class="fpdf-icon" :stroke-width="1.75" />
               {{ item.label }}
             </button>
             <div v-if="overflowItems.length > 0" class="foxycape-pdf-toolbar-more__rule" />

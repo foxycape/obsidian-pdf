@@ -1,10 +1,10 @@
 import { addIcon } from 'obsidian'
 
-/** Same Lucide Astroid mark as the selection-toolbar Ask AI button. */
+/** Same Lucide Sparkles mark as the selection-toolbar Ask AI button. */
 export const ASTROID_ICON_ID = 'foxycape-astroid'
 
-const ASTROID_PATH =
-  'M12.983 21.186a1 1 0 0 1-1.966 0 10 10 0 0 0-8.203-8.203 1 1 0 0 1 0-1.966 10 10 0 0 0 8.203-8.203 1 1 0 0 1 1.966 0 10 10 0 0 0 8.203 8.203 1 1 0 0 1 0 1.966 10 10 0 0 0-8.203 8.203'
+const SPARKLES_MARKUP =
+  '<path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/>'
 
 /**
  * Register the toolbar AI icon for Obsidian menus.
@@ -13,6 +13,6 @@ const ASTROID_PATH =
 export const registerAstroidIcon = () => {
   addIcon(
     ASTROID_ICON_ID,
-    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="100%" height="100%"><path d="${ASTROID_PATH}"/></svg>`,
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="100%" height="100%">${SPARKLES_MARKUP}</svg>`,
   )
 }
